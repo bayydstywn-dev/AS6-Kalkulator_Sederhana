@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KALKULATOR"
+        android:background="#4F8CFF"
+        android:gravity="center"
+        android:fontFamily="sans-serif-black"
+        android:textSize="30sp"
+        android:textColor="@color/white"
+        android:padding="10dp"
+        />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal= "15dp"
+        android:layout_marginTop="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bilangan 1" />
+
+        <EditText
+            android:id="@+id/num1"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Masukkan Bilangan Pertama"
+            android:layout_marginTop="10dp" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal= "15dp"
+        android:layout_marginTop="10dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bilangan 2" />
+
+    <EditText
+        android:id="@+id/num2"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Masukkan Bilangan Kedua"
+        android:layout_marginTop="10dp" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp">
+
+        <Button
+            android:id="@+id/btn_tambah"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            app:cornerRadius = "0dp"
+            android:text="+"
+            android:fontFamily="sans-serif-black"
+            android:textSize="90sp"
+            android:layout_gravity="left"
+            android:layout_marginLeft="10dp"
+            android:backgroundTint="#4F8CFF"
+            />
+
+        <Button
+            android:id="@+id/btn_kurang"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            app:cornerRadius = "0dp"
+            android:text="-"
+            android:fontFamily="sans-serif-black"
+            android:textSize="90sp"
+            android:layout_gravity="right"
+            android:layout_marginRight="10dp"
+            android:backgroundTint="#4F8CFF"
+            />
+
+        <Button
+            android:id="@+id/btn_kali"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            app:cornerRadius = "0dp"
+            android:text="x"
+            android:fontFamily="sans-serif-black"
+            android:textSize="90sp"
+            android:layout_gravity="left"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="170dp"
+            android:backgroundTint="#4F8CFF"
+            />
+
+        <Button
+            android:id="@+id/btn_bagi"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            app:cornerRadius = "0dp"
+            android:text="÷"
+            android:fontFamily="sans-serif-black"
+            android:textSize="90sp"
+            android:layout_gravity="right"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="170dp"
+            android:backgroundTint="#4F8CFF"
+            />
+
+    </FrameLayout>
+
+    <EditText
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:textSize="15sp"
+        android:text="Manusia bukanlah matematika yang bisa dijelaskan secara logika."
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="50dp"/>
+
+</LinearLayout>

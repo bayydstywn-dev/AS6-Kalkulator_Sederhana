@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity2"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="KALKULATOR"
+        android:background="#4F8CFF"
+        android:gravity="center"
+        android:fontFamily="sans-serif-black"
+        android:textSize="30sp"
+        android:textColor="@color/white"
+        android:padding="10dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="HASIL DARI :"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_marginTop="40dp"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="25dp"/>
+
+    <TextView
+        android:id="@+id/soalMAT"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:textSize="50sp"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:text=""
+        android:fontFamily="sans-serif-black"
+        android:background="#4F8CFF"
+        android:textColor="@color/white"
+        android:layout_marginTop="10dp"
+        />
+
+    <TextView
+        android:id="@+id/hasil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#4F8CFF"
+        android:text="0"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:textSize="180sp"
+        android:fontFamily="sans-serif-black"
+        android:layout_marginTop="80dp"/>
+
+    <Button
+        android:id="@+id/back"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="0dp"
+        android:backgroundTint="#4F8CFF"
+        android:gravity="center"
+        android:text="BACK"
+        android:textSize="25sp"
+        android:fontFamily=""
+        app:cornerRadius="0dp"
+        android:layout_marginTop="144dp"/>
+</LinearLayout>
